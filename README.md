@@ -1,6 +1,7 @@
 # flutter_intern_dashboard
 
 A new Flutter project.
+Author :Anupama Rawat
 
 ## Getting Started
 
